@@ -1,0 +1,10 @@
+# core
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4
+pandas>=2.1
+matplotlib>=3.8
+
+# real-data scripts (05, 06) only
+obp==0.4.1
+scikit-uplift>=0.5,<0.6
