@@ -4,7 +4,7 @@ Contextual multi-armed bandits, uplift modeling, and off-policy evaluation for
 next-best-action decisioning — implemented from scratch (numpy / scikit-learn) and
 validated on a synthetic environment with known ground truth plus two real datasets.
 
-## What's inside
+## Content
 
 - `decisionlab/env.py` — synthetic marketing environment with closed-form ground truth.
 - `decisionlab/ope.py` — off-policy evaluation: Direct Method, IPS, SNIPS, Doubly-Robust.
